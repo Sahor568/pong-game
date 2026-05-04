@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: #00d4ff;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    gap: 40px;
+}
+
+.score {
+    background: rgba(0, 212, 255, 0.1);
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 2px solid #00d4ff;
+    min-width: 150px;
+}
+
+.score h2 {
+    color: #00d4ff;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.score p {
+    color: #fff;
+    font-size: 3em;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+#gameCanvas {
+    display: block;
+    background: linear-gradient(to right, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
+    border: 3px solid #00d4ff;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    cursor: none;
+}
+
+.controls {
+    color: #fff;
+    margin-top: 20px;
+    font-size: 0.9em;
+    line-height: 1.6;
+}
+
+.controls p {
+    color: #00d4ff;
+    text-shadow: 0 0 5px rgba(0, 212, 255, 0.3);
+}
